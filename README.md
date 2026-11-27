@@ -7,6 +7,7 @@
 |---|---|
 | `N24DCCN055.pdf` | Báo cáo 92 trang: Chương 12 (12.1 → 12.6) + Phụ lục thiết kế CSDL quan hệ (ERD, chuẩn hóa, MySQL) |
 | `chuong12_demo_java.zip` | Mã Java demo |
+| `chuong12_java_source/` | Mã Java nguồn đã sửa (xem `README.txt` bên trong) — chạy `run.bat` để mở menu 8 mục |
 | `database/mysql/` | `QuanLyNhanSu.sql` (7 bảng gốc) · `03_du_lieu_cham_cong_10_11.sql` (dữ liệu mẫu) · `04_chuan_hoa_bangluong.sql` (chuẩn hóa + view) |
 
 ## 2. Chạy demo Java (JDK 17 trở lên)
